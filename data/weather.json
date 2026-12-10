@@ -8,39 +8,39 @@
       "id": 800,
       "main": "Clear",
       "description": "clear sky",
-      "icon": "01n"
+      "icon": "01d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 2.62,
-    "feels_like": -3.49,
-    "temp_min": 2.62,
-    "temp_max": 2.99,
-    "pressure": 1016,
-    "humidity": 17,
-    "sea_level": 1016,
-    "grnd_level": 817
+    "temp": 3.73,
+    "feels_like": -2.03,
+    "temp_min": 3.73,
+    "temp_max": 3.99,
+    "pressure": 1015,
+    "humidity": 21,
+    "sea_level": 1015,
+    "grnd_level": 820
   },
   "visibility": 10000,
   "wind": {
     "speed": 9.77,
-    "deg": 270
+    "deg": 250
   },
   "clouds": {
     "all": 0
   },
-  "dt": 1796838105,
+  "dt": 1796886919,
   "sys": {
     "type": 2,
     "id": 47737,
     "country": "IR",
-    "sunrise": 1796787138,
-    "sunset": 1796822460
+    "sunrise": 1796873585,
+    "sunset": 1796908866
   },
   "timezone": 12600,
   "id": 112931,
   "name": "Tehran",
   "cod": 200,
-  "_last_updated_utc": "2026-12-09T17:42:18.430Z"
+  "_last_updated_utc": "2026-12-10T07:24:55.542Z"
 }
