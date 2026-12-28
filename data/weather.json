@@ -8,29 +8,29 @@
       "id": 721,
       "main": "Haze",
       "description": "haze",
-      "icon": "50d"
+      "icon": "50n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 1.99,
-    "feels_like": 1.99,
-    "temp_min": 1.99,
-    "temp_max": 1.99,
-    "pressure": 1025,
-    "humidity": 64,
-    "sea_level": 1025,
-    "grnd_level": 828
+    "temp": 2.99,
+    "feels_like": 2.99,
+    "temp_min": 2.99,
+    "temp_max": 2.99,
+    "pressure": 1021,
+    "humidity": 60,
+    "sea_level": 1021,
+    "grnd_level": 825
   },
-  "visibility": 2500,
+  "visibility": 3000,
   "wind": {
     "speed": 0,
     "deg": 0
   },
   "clouds": {
-    "all": 0
+    "all": 16
   },
-  "dt": 1798435050,
+  "dt": 1798472941,
   "sys": {
     "type": 1,
     "id": 7464,
@@ -42,5 +42,5 @@
   "id": 112931,
   "name": "Tehran",
   "cod": 200,
-  "_last_updated_utc": "2026-12-28T05:17:30.096Z"
+  "_last_updated_utc": "2026-12-28T15:50:42.784Z"
 }
